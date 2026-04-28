@@ -1,0 +1,10 @@
+@import url('./basec.css');
+/* підключення іншого файлу сss(імпортування)  */
+@import url(./logo.css);
+@import url(./socials.css);
+@import url(./navigation.css);
+@import url(./hero.css);
+@import url(./about-us.css);
+@import url(./section.css);
+@import url(./catalog.css);
+@import url('./sr-only.css');
